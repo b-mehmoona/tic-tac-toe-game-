@@ -1,2 +1,2 @@
 # tic-tac-toe-game-
-Interactive two-player Tic-Tac-Toe game developed using HTML
+An interactive two-player Tic-Tac-Toe game with a chalkboard design, developed as a Computer Science project.
